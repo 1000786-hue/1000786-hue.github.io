@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fun Facts | Earth Day</title>
+    <link rel="icon" type="image/webp" href="boruto-dojutsu.webp">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body class="light-theme">
+    <div class="nav-panel">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="site-banner" href="index.html">
+                <img src="earth-day-2026-eco-banner.svg" alt="London Earth Day 2026: Our planet, our future, our responsibility">
+            </a>
+            <a class="nav-button" href="index.html">Home</a>
+            <a class="nav-button" href="about-us.html">About Us</a>
+            <a class="nav-button" href="community.html">Community</a>
+            <a class="nav-button" href="gallery.html">Gallery</a>
+            <a class="nav-button" href="fun-facts.html" aria-current="page">Fun Facts</a>
+            <a class="nav-button" href="register-interest.html">Register Interest</a>
+            <a class="nav-button" href="events.html">Events</a>
+            <a class="nav-button" href="earth-day-quiz.html">Earth Day Quiz</a>
+        </nav>
+    </div>
+    <main>
+        <div class="fun-facts-header">
+            <h1>Fun Facts</h1>
+            <svg class="earth-animation" viewBox="0 0 100 100" role="img" aria-label="Animated illustration of Earth">
+                <defs>
+                    <clipPath id="earth-clip">
+                        <circle cx="50" cy="50" r="44"></circle>
+                    </clipPath>
+                </defs>
+                <circle cx="50" cy="50" r="44" fill="#1682b4"></circle>
+                <g clip-path="url(#earth-clip)">
+                    <g class="earth-land">
+                        <path d="M10 26 19 18l9 2 4 7 8 2 4 8-7 6-2 8-8 2-4 9-7-2-2-9-8-4 2-8-4-7zm24 27 8 3 4 9-3 10-7 8-4-8 3-9-5-7z" fill="#69bf70"></path>
+                        <path d="m47 23 8-6 10 2 5 7 10 1 4 8-7 5-2 8-8 3-3 9-6 5-4-8-8-3-3-8-7-4 3-8zm10 40 7-5 8 3 3 9-5 12-7 7-5-7 2-10-5-3z" fill="#69bf70"></path>
+                        <path d="M5 8h90v84H5z" fill="none" stroke="#d8f1ff" stroke-opacity=".35" stroke-width="2"></path>
+                    </g>
+                    <ellipse cx="50" cy="50" rx="20" ry="44" fill="none" stroke="#d8f1ff" stroke-opacity=".45" stroke-width="2"></ellipse>
+                    <path d="M7 37h86M7 63h86" fill="none" stroke="#d8f1ff" stroke-opacity=".35" stroke-width="2"></path>
+                </g>
+                <circle cx="50" cy="50" r="44" fill="none" stroke="#155b7e" stroke-width="3"></circle>
+            </svg>
+        </div>
+        <section class="fast-facts fun-facts-section" aria-labelledby="earth-facts-title">
+            <h2 id="earth-facts-title" class="blue-light-heading">A little more about our planet</h2>
+            <div class="fact-grid">
+                <p><strong>Earth Day is 22 April.</strong><br>People around the world use the day to celebrate the environment and take action for a healthier planet.</p>
+                <p><strong>The first Earth Day was in 1970.</strong><br>It helped bring environmental issues into the public conversation.</p>
+                <p><strong>Healthy soil is full of life.</strong><br>It supports plants, stores water and provides a home for many organisms.</p>
+                <p><strong>Trees do more than provide shade.</strong><br>They also offer habitats for wildlife and help cool the places where we live.</p>
+                <p><strong>Small actions add up.</strong><br>Using a reusable bottle or bag can help reduce the amount of single-use waste we create.</p>
+                <p><strong>Nature is close to home.</strong><br>Parks, gardens and street trees all help make neighbourhoods greener and more welcoming.</p>
+                <p><strong>Pollinators support food crops.</strong><br>Bees, butterflies and other pollinators help many flowering plants reproduce.</p>
+                <p><strong>Wetlands help protect wildlife.</strong><br>They provide habitat and can absorb excess water during heavy rain.</p>
+                <p><strong>Urban trees cool streets.</strong><br>Their shade can lower surface temperatures and make outdoor spaces more comfortable.</p>
+                <p><strong>Wind can make electricity.</strong><br>Turbines generate power without burning fuel while they are operating.</p>
+                <p><strong>Composting returns nutrients to soil.</strong><br>Food scraps and garden waste can be turned into compost instead of being sent to landfill.</p>
+                <p><strong>LED bulbs use less electricity.</strong><br>They use less energy than traditional incandescent bulbs and usually last longer.</p>
+            </div>
+        </section>
+    </main>
+    <details class="settings">
+        <summary class="settings-toggle" aria-label="Settings" title="Settings">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24">
+                <circle cx="12" cy="5" r="2"></circle>
+                <circle cx="12" cy="12" r="2"></circle>
+                <circle cx="12" cy="19" r="2"></circle>
+            </svg>
+        </summary>
+        <div class="settings-menu">
+            <p class="settings-heading">Settings</p>
+            <button class="theme-toggle" type="button">Use dark theme</button>
+            <div class="text-size-setting">
+                <label for="text-size">Text size</label>
+                <select id="text-size" class="text-size-select">
+                    <option value="87.5">Small</option>
+                    <option value="100">Default</option>
+                    <option value="112.5">Large</option>
+                    <option value="125">Extra large</option>
+                </select>
+            </div>
+        </div>
+    </details>
+    <script src="app.js"></script>
+</body>
+</html>

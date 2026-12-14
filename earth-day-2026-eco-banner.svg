@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" role="img" aria-labelledby="title description">
+  <title id="title">London Earth Day 2026</title>
+  <desc id="description">Our planet, our future, our responsibility.</desc>
+  <rect width="720" height="180" rx="24" fill="#f5fff3"/>
+  <circle cx="94" cy="90" r="68" fill="#176b3a"/>
+  <circle cx="94" cy="90" r="54" fill="#61c66b"/>
+  <path d="M52 91c15-7 26-3 34-15 8-11 20-12 30-6l8 11 19 5-6 15-17 2-11 17-17-2-11-14-18-1z" fill="#f5fff3"/>
+  <path d="M94 37c-1 20-4 38-1 55 3 19 12 35 25 50" fill="none" stroke="#176b3a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M91 70c-15-16-26-16-34-12 4 15 16 24 35 25m5 17c14-15 26-18 37-15-4 17-17 27-36 29" fill="none" stroke="#176b3a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="190" y="67" fill="#176b3a" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="3">LONDON</text>
+  <text x="186" y="116" fill="#173b23" font-family="Arial, sans-serif" font-size="48" font-weight="800">EARTH DAY <tspan fill="#26984d">2026</tspan></text>
+  <path d="M190 135h470" stroke="#83c98a" stroke-width="3"/>
+  <text x="190" y="160" fill="#315d3b" font-family="Arial, sans-serif" font-size="19">Our planet, our future, our responsibility.</text>
+</svg>

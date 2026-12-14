@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Interest | Earth Day</title>
+    <link rel="icon" type="image/webp" href="boruto-dojutsu.webp">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body class="light-theme">
+    <div class="nav-panel">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="site-banner" href="index.html">
+                <img src="earth-day-2026-eco-banner.svg" alt="London Earth Day 2026: Our planet, our future, our responsibility">
+            </a>
+            <a class="nav-button" href="index.html">Home</a>
+            <a class="nav-button" href="about-us.html">About Us</a>
+            <a class="nav-button" href="community.html">Community</a>
+            <a class="nav-button" href="gallery.html">Gallery</a>
+            <a class="nav-button" href="fun-facts.html">Fun Facts</a>
+            <a class="nav-button" href="register-interest.html" aria-current="page">Register Interest</a>
+            <a class="nav-button" href="events.html">Events</a>
+            <a class="nav-button" href="earth-day-quiz.html">Earth Day Quiz</a>
+        </nav>
+    </div>
+    <main class="register-interest-main">
+        <h1>Register Interest</h1>
+        <section class="fast-facts" aria-labelledby="interest-title">
+            <h2 id="interest-title" class="blue-light-heading"><span aria-hidden="true">&#127793;</span> Register Your Interest</h2>
+            <p>Join our community and help make a difference for the planet.</p>
+            <form class="interest-form">
+                <label for="interest-name">Name</label>
+                <input id="interest-name" name="name" type="text" autocomplete="name" placeholder="Enter your name" required>
+
+                <label for="interest-email">Email address</label>
+                <input id="interest-email" name="email" type="email" autocomplete="email" placeholder="Enter your email" required>
+
+                <label for="interest-area">Town or general area (optional)</label>
+                <input id="interest-area" name="area" type="text" autocomplete="address-level2" placeholder="e.g. London">
+
+                <fieldset>
+                    <legend>What activities interest you?</legend>
+                    <label><input type="checkbox" name="interest" value="planting"> Community planting</label>
+                    <label><input type="checkbox" name="interest" value="clean-ups"> Local clean-ups</label>
+                    <label><input type="checkbox" name="interest" value="workshops"> Environmental workshops</label>
+                    <label><input type="checkbox" name="interest" value="recycling"> Recycling projects</label>
+                    <label><input type="checkbox" name="interest" value="wildlife"> Wildlife protection</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>When are you available?</legend>
+                    <label><input type="checkbox" name="availability" value="weekdays"> Weekdays</label>
+                    <label><input type="checkbox" name="availability" value="weekends"> Weekends</label>
+                    <label><input type="checkbox" name="availability" value="school-holidays"> School holidays</label>
+                    <label><input type="checkbox" name="availability" value="flexible"> Flexible</label>
+                </fieldset>
+
+                <label for="interest-comments">Additional comments (optional)</label>
+                <textarea id="interest-comments" name="comments" rows="4" placeholder="Share an idea or tell us what you'd like to get involved in..."></textarea>
+
+                <label class="interest-updates"><input type="checkbox" name="updates" value="yes"> I'd like to receive updates about future Earth Day activities.</label>
+
+                <button type="submit">Submit interest</button>
+                <p id="interest-status" role="status" aria-live="polite"></p>
+            </form>
+            <p class="interest-disclaimer">This is an interactive example only. Don't enter real personal details.</p>
+        </section>
+    </main>
+    <details class="settings">
+        <summary class="settings-toggle" aria-label="Settings" title="Settings">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24">
+                <circle cx="12" cy="5" r="2"></circle>
+                <circle cx="12" cy="12" r="2"></circle>
+                <circle cx="12" cy="19" r="2"></circle>
+            </svg>
+        </summary>
+        <div class="settings-menu">
+            <p class="settings-heading">Settings</p>
+            <button class="theme-toggle" type="button">Use dark theme</button>
+            <div class="text-size-setting">
+                <label for="text-size">Text size</label>
+                <select id="text-size" class="text-size-select">
+                    <option value="87.5">Small</option>
+                    <option value="100">Default</option>
+                    <option value="112.5">Large</option>
+                    <option value="125">Extra large</option>
+                </select>
+            </div>
+        </div>
+    </details>
+    <script src="app.js"></script>
+</body>
+</html>

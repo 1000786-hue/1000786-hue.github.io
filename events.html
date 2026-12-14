@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events | Earth Day</title>
+    <link rel="icon" type="image/webp" href="boruto-dojutsu.webp">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body class="light-theme">
+    <div class="nav-panel">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="site-banner" href="index.html">
+                <img src="earth-day-2026-eco-banner.svg" alt="London Earth Day 2026: Our planet, our future, our responsibility">
+            </a>
+            <a class="nav-button" href="index.html">Home</a>
+            <a class="nav-button" href="about-us.html">About Us</a>
+            <a class="nav-button" href="community.html">Community</a>
+            <a class="nav-button" href="gallery.html">Gallery</a>
+            <a class="nav-button" href="fun-facts.html">Fun Facts</a>
+            <a class="nav-button" href="register-interest.html">Register Interest</a>
+            <a class="nav-button" href="events.html" aria-current="page">Events</a>
+            <a class="nav-button" href="earth-day-quiz.html">Earth Day Quiz</a>
+        </nav>
+    </div>
+    <main class="events-main">
+        <h1>Events</h1>
+        <section class="calendar-overview" aria-labelledby="events-intro-title">
+            <div class="calendar-overview-copy">
+                <h2 id="events-intro-title" class="blue-light-heading">Earth Day Calendar</h2>
+                <p>Keep track of the most recent and next annual Earth Day observances. Local community event dates have not been confirmed.</p>
+            </div>
+            <aside class="countdown-widget" aria-labelledby="countdown-title">
+                <div class="countdown-heading">
+                    <span class="clock-icon" aria-hidden="true"></span>
+                    <h3 id="countdown-title">Countdown to Earth Day</h3>
+                </div>
+                <p class="countdown-target"><time id="next-earth-day-label" datetime="2027-04-22">22 April 2027</time></p>
+                <div class="countdown-units" id="earth-day-countdown" role="timer" aria-live="off" aria-label="Time until the next Earth Day">
+                    <span class="countdown-unit"><strong id="countdown-days">--</strong><small>days</small></span>
+                    <span class="countdown-unit"><strong id="countdown-hours">--</strong><small>hours</small></span>
+                    <span class="countdown-unit"><strong id="countdown-minutes">--</strong><small>mins</small></span>
+                    <span class="countdown-unit"><strong id="countdown-seconds">--</strong><small>secs</small></span>
+                </div>
+            </aside>
+        </section>
+        <section class="event-calendar" aria-labelledby="calendar-title">
+            <h2 id="calendar-title" class="blue-light-heading">Recent and upcoming</h2>
+            <ol class="calendar-list">
+                <li class="calendar-entry">
+                    <div class="calendar-date" aria-hidden="true">
+                        <span class="calendar-day">22</span>
+                        <span class="calendar-month" id="upcoming-earth-day-month">APR 2027</span>
+                    </div>
+                    <div class="calendar-details">
+                        <p class="calendar-status">Next observance</p>
+                        <h3 id="upcoming-earth-day-title">Earth Day 2027</h3>
+                        <p><time id="upcoming-earth-day-date" datetime="2027-04-22">Thursday, 22 April 2027</time></p>
+                    </div>
+                </li>
+                <li class="calendar-entry">
+                    <div class="calendar-date" aria-hidden="true">
+                        <span class="calendar-day">22</span>
+                        <span class="calendar-month" id="recent-earth-day-month">APR 2026</span>
+                    </div>
+                    <div class="calendar-details">
+                        <p class="calendar-status">Most recent observance</p>
+                        <h3 id="recent-earth-day-title">Earth Day 2026</h3>
+                        <p><time id="recent-earth-day-date" datetime="2026-04-22">Wednesday, 22 April 2026</time></p>
+                    </div>
+                </li>
+            </ol>
+            <p class="calendar-note">These dates mark Earth Day, not confirmed local activities. Check with local organisers for community event times and locations.</p>
+        </section>
+        <section class="fast-facts" aria-labelledby="event-ideas-title">
+            <h2 id="event-ideas-title" class="blue-light-heading">Ways to get involved</h2>
+            <div class="fact-grid">
+                <p><strong>Community planting</strong><br>Help add flowers, shrubs or trees to a shared space and make it more welcoming for people and wildlife.</p>
+                <p><strong>Neighbourhood clean-up</strong><br>Gather a small group to collect litter in a local park or along a well-used walking route.</p>
+                <p><strong>Repair and reuse</strong><br>Swap, mend or repurpose household items to keep useful things in circulation for longer.</p>
+                <p><strong>Nature walk</strong><br>Explore a local green space and notice the plants, insects and birds that live there.</p>
+            </div>
+            <p><a href="register-interest.html">Register your interest</a> in taking part.</p>
+        </section>
+    </main>
+    <details class="settings">
+        <summary class="settings-toggle" aria-label="Settings" title="Settings">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24">
+                <circle cx="12" cy="5" r="2"></circle>
+                <circle cx="12" cy="12" r="2"></circle>
+                <circle cx="12" cy="19" r="2"></circle>
+            </svg>
+        </summary>
+        <div class="settings-menu">
+            <p class="settings-heading">Settings</p>
+            <button class="theme-toggle" type="button">Use dark theme</button>
+            <div class="text-size-setting">
+                <label for="text-size">Text size</label>
+                <select id="text-size" class="text-size-select">
+                    <option value="87.5">Small</option>
+                    <option value="100">Default</option>
+                    <option value="112.5">Large</option>
+                    <option value="125">Extra large</option>
+                </select>
+            </div>
+        </div>
+    </details>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earth Day Quiz | Earth Day</title>
+    <link rel="icon" type="image/webp" href="boruto-dojutsu.webp">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body class="light-theme">
+    <div class="nav-panel">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="site-banner" href="index.html">
+                <img src="earth-day-2026-eco-banner.svg" alt="London Earth Day 2026: Our planet, our future, our responsibility">
+            </a>
+            <a class="nav-button" href="index.html">Home</a>
+            <a class="nav-button" href="about-us.html">About Us</a>
+            <a class="nav-button" href="community.html">Community</a>
+            <a class="nav-button" href="gallery.html">Gallery</a>
+            <a class="nav-button" href="fun-facts.html">Fun Facts</a>
+            <a class="nav-button" href="register-interest.html">Register Interest</a>
+            <a class="nav-button" href="events.html">Events</a>
+            <a class="nav-button" href="earth-day-quiz.html" aria-current="page">Earth Day Quiz</a>
+        </nav>
+    </div>
+    <main class="quiz-main">
+        <h1>Earth Day Quiz</h1>
+        <p class="quiz-intro">Test your knowledge of Earth Day and the environment.</p>
+        <form class="earth-day-quiz">
+            <fieldset class="quiz-question">
+                <legend>1. On which date is Earth Day celebrated each year?</legend>
+                <label><input type="radio" name="q1" value="22 April" data-correct="true" required> 22 April</label>
+                <label><input type="radio" name="q1" value="1 June"> 1 June</label>
+                <label><input type="radio" name="q1" value="31 October"> 31 October</label>
+                <p class="quiz-feedback" aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset class="quiz-question">
+                <legend>2. When was the first Earth Day observed?</legend>
+                <label><input type="radio" name="q2" value="1970" data-correct="true" required> 1970</label>
+                <label><input type="radio" name="q2" value="1985"> 1985</label>
+                <label><input type="radio" name="q2" value="2000"> 2000</label>
+                <p class="quiz-feedback" aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset class="quiz-question">
+                <legend>3. What do pollinators such as bees help many flowering plants do?</legend>
+                <label><input type="radio" name="q3" value="Reproduce" data-correct="true" required> Reproduce</label>
+                <label><input type="radio" name="q3" value="Make rain"> Make rain</label>
+                <label><input type="radio" name="q3" value="Clean the air"> Clean the air</label>
+                <p class="quiz-feedback" aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset class="quiz-question">
+                <legend>4. How can wetlands help communities and wildlife?</legend>
+                <label><input type="radio" name="q4" value="Absorb excess water and provide habitat" data-correct="true" required> Absorb excess water and provide habitat</label>
+                <label><input type="radio" name="q4" value="Turn seawater into drinking water"> Turn seawater into drinking water</label>
+                <label><input type="radio" name="q4" value="Stop all storms"> Stop all storms</label>
+                <p class="quiz-feedback" aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset class="quiz-question">
+                <legend>5. What is one benefit of generating electricity with wind turbines?</legend>
+                <label><input type="radio" name="q5" value="They generate electricity without burning fuel while operating" data-correct="true" required> They generate electricity without burning fuel while operating</label>
+                <label><input type="radio" name="q5" value="They need no wind"> They need no wind</label>
+                <label><input type="radio" name="q5" value="They produce petrol"> They produce petrol</label>
+                <p class="quiz-feedback" aria-live="polite"></p>
+            </fieldset>
+
+            <div class="quiz-actions">
+                <button type="submit">Check answers</button>
+                <button type="reset">Try again</button>
+            </div>
+            <p class="quiz-result" id="quiz-result" role="status" aria-live="polite"></p>
+        </form>
+    </main>
+    <details class="settings">
+        <summary class="settings-toggle" aria-label="Settings" title="Settings">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24">
+                <circle cx="12" cy="5" r="2"></circle>
+                <circle cx="12" cy="12" r="2"></circle>
+                <circle cx="12" cy="19" r="2"></circle>
+            </svg>
+        </summary>
+        <div class="settings-menu">
+            <p class="settings-heading">Settings</p>
+            <button class="theme-toggle" type="button">Use dark theme</button>
+            <div class="text-size-setting">
+                <label for="text-size">Text size</label>
+                <select id="text-size" class="text-size-select">
+                    <option value="87.5">Small</option>
+                    <option value="100">Default</option>
+                    <option value="112.5">Large</option>
+                    <option value="125">Extra large</option>
+                </select>
+            </div>
+        </div>
+    </details>
+    <script src="app.js"></script>
+</body>
+</html>
